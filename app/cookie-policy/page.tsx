@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Cookie Policy",
-  description: "How cookies and similar technologies are used on the Charfoos Reiter Hébert PC website.",
+  description: "How cookies and similar technologies are used on the Charfoos Reiter Hébert, PC website.",
   alternates: { canonical: "/cookie-policy" },
 };
 

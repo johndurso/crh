@@ -7,7 +7,7 @@ import { team } from "@/lib/team";
 export const metadata: Metadata = {
   title: "About CRH",
   description:
-    "Since 1977, Charfoos Reiter Hébert PC has focused on defending employers and insurers in Michigan workers' compensation matters. Learn about our firm and our approach.",
+    "Since 1977, Charfoos Reiter Hébert, PC has focused on defending employers and insurers in Michigan workers' compensation matters. Learn about our firm and our approach.",
   alternates: { canonical: "/about" },
 };
 
@@ -52,7 +52,7 @@ export default function AboutPage() {
         title="Defending Michigan employers since 1977."
         intro={
           <p>
-            Charfoos Reiter Hébert PC specializes in the defense of workers&rsquo; compensation and related actions. We are
+            Charfoos Reiter Hébert, PC specializes in the defense of workers&rsquo; compensation and related actions. We are
             locally owned, cover the whole state, and bring more than a century of combined experience to every claim.
           </p>
         }
@@ -64,7 +64,7 @@ export default function AboutPage() {
           <div className="space-y-5 text-lg lg:col-span-7">
             <SectionHeading eyebrow="Our firm" title="A practice built on depth, not breadth." className="mb-10" />
             <p>
-              For nearly five decades, Charfoos Reiter Hébert PC has represented employers and insurance carriers in
+              For nearly five decades, Charfoos Reiter Hébert, PC has represented employers and insurance carriers in
               workers&rsquo; compensation matters across Michigan. Our attorneys understand the Workers&rsquo; Disability
               Compensation Act in detail &mdash; and the practical realities of managing claims while keeping a business
               running.

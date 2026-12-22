@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How Charfoos Reiter Hébert PC collects, uses, and shares personal information through its website.",
+    "How Charfoos Reiter Hébert, PC collects, uses, and shares personal information through its website.",
   alternates: { canonical: "/privacy-policy" },
 };
 

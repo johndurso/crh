@@ -1,5 +1,5 @@
 export const site = {
-  name: "Charfoos Reiter Hébert PC",
+  name: "Charfoos Reiter Hébert, PC",
   shortName: "CRH",
   url: "https://www.michigancompdefense.com",
   description:

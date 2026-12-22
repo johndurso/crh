@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Accessibility Statement",
   description:
-    "Charfoos Reiter Hébert PC's commitment to an accessible website, and how to report a problem or ask for help.",
+    "Charfoos Reiter Hébert, PC's commitment to an accessible website, and how to report a problem or ask for help.",
   alternates: { canonical: "/accessibility-statement" },
 };
 

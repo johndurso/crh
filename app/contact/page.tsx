@@ -8,7 +8,7 @@ import ContactForm from "./ContactForm";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Charfoos Reiter Hébert PC in Farmington Hills, MI about workers' compensation defense. Call (248) 626-7300 or send a message.",
+    "Contact Charfoos Reiter Hébert, PC in Farmington Hills, MI about workers' compensation defense. Call (248) 626-7300 or send a message.",
   alternates: { canonical: "/contact" },
 };
 
@@ -83,7 +83,7 @@ export default function ContactPage() {
 
       <section aria-label="Office location map" className="h-[22rem] bg-light md:h-[28rem]">
         <iframe
-          title="Map to Charfoos Reiter Hébert PC"
+          title="Map to Charfoos Reiter Hébert, PC"
           src={mapSrc}
           className="size-full border-0 grayscale-[30%]"
           loading="lazy"

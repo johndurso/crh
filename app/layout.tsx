@@ -8,8 +8,8 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Michigan Workers' Compensation Defense Attorneys | Charfoos Reiter Hébert PC",
-    template: "%s | Charfoos Reiter Hébert PC",
+    default: "Michigan Workers' Compensation Defense Attorneys | Charfoos Reiter Hébert, PC",
+    template: "%s | Charfoos Reiter Hébert, PC",
   },
   description: site.description,
   openGraph: {

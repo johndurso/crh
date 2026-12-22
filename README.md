@@ -1,4 +1,4 @@
-# Charfoos Reiter Hébert PC — website
+# Charfoos Reiter Hébert, PC — website
 
 Next.js 16 (App Router) + Tailwind CSS 4. Every page is statically prerendered, so it's fast and cheap to host on Vercel.
 

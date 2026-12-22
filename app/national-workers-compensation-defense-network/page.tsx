@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "National Workers' Compensation Defense Network (NWCDN)",
   description:
-    "Charfoos Reiter Hébert PC is a member of the National Workers' Compensation Defense Network (NWCDN), giving Michigan employers and insurers access to vetted defense counsel nationwide.",
+    "Charfoos Reiter Hébert, PC is a member of the National Workers' Compensation Defense Network (NWCDN), giving Michigan employers and insurers access to vetted defense counsel nationwide.",
   alternates: { canonical: "/national-workers-compensation-defense-network" },
 };
 
@@ -22,7 +22,7 @@ const sections: ServiceSection[] = [
         <p>
           Navigating the complexities of workers&rsquo; compensation defense requires experience, coordination, and
           reliable resources. As a trusted member of the National Workers&rsquo; Compensation Defense Network (NWCDN),
-          Charfoos Reiter Hébert PC serves as a strategic partner for employers and insurers throughout Michigan.
+          Charfoos Reiter Hébert, PC serves as a strategic partner for employers and insurers throughout Michigan.
         </p>
         <p>
           Our statewide practice, combined with the strength of the NWCDN, allows us to deliver comprehensive and
@@ -49,7 +49,7 @@ const sections: ServiceSection[] = [
     title: "Signs you need NWCDN-affiliated defense",
     lead: (
       <p>
-        Knowing when to engage an NWCDN-affiliated firm like Charfoos Reiter Hébert PC can be critical to protecting
+        Knowing when to engage an NWCDN-affiliated firm like Charfoos Reiter Hébert, PC can be critical to protecting
         your business interests. Indicators include:
       </p>
     ),
@@ -74,7 +74,7 @@ const sections: ServiceSection[] = [
     lead: (
       <p>
         The NWCDN offers advantages that strengthen a company&rsquo;s overall defense strategy. As a member, Charfoos
-        Reiter Hébert PC delivers these benefits directly to Michigan employers and insurers:
+        Reiter Hébert, PC delivers these benefits directly to Michigan employers and insurers:
       </p>
     ),
     items: [
@@ -89,7 +89,7 @@ const sections: ServiceSection[] = [
   },
   {
     id: "why-crh",
-    title: "Why choose Charfoos Reiter Hébert PC",
+    title: "Why choose Charfoos Reiter Hébert, PC",
     lead: (
       <p>
         Choosing CRH means partnering with a defense firm that combines Michigan-based experience with nationwide
@@ -113,7 +113,7 @@ const sections: ServiceSection[] = [
       <>
         <p>
           When workers&rsquo; compensation issues arise, experienced defense counsel can make a measurable difference.
-          Charfoos Reiter Hébert PC, supported by the National Workers&rsquo; Compensation Defense Network, is prepared
+          Charfoos Reiter Hébert, PC, supported by the National Workers&rsquo; Compensation Defense Network, is prepared
           to provide the strong, efficient defense your business deserves.
         </p>
         <p>

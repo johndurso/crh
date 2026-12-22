@@ -8,7 +8,7 @@ import { team } from "@/lib/team";
 export const metadata: Metadata = {
   title: "Our Team",
   description:
-    "Meet the workers' compensation defense attorneys of Charfoos Reiter Hébert PC in Farmington Hills, Michigan.",
+    "Meet the workers' compensation defense attorneys of Charfoos Reiter Hébert, PC in Farmington Hills, Michigan.",
   alternates: { canonical: "/about/our-team" },
 };
 

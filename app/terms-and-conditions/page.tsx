@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms and Conditions",
-  description: "The terms that govern use of the Charfoos Reiter Hébert PC website.",
+  description: "The terms that govern use of the Charfoos Reiter Hébert, PC website.",
   alternates: { canonical: "/terms-and-conditions" },
 };
 

@@ -43,7 +43,7 @@ export default function HomePage() {
               Strategic defense for Michigan <em className="font-normal italic text-white/90">employers &amp; insurers.</em>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
-              Charfoos Reiter Hébert PC has defended workers&rsquo; compensation claims since 1977 &mdash; with focused,
+              Charfoos Reiter Hébert, PC has defended workers&rsquo; compensation claims since 1977 &mdash; with focused,
               efficient representation backed by a national network of defense counsel.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
@@ -103,7 +103,7 @@ export default function HomePage() {
           </div>
           <div className="space-y-5 text-lg lg:col-span-7">
             <p>
-              Charfoos Reiter Hébert PC has been a trusted name in workers&rsquo; compensation law since 1977. With over a
+              Charfoos Reiter Hébert, PC has been a trusted name in workers&rsquo; compensation law since 1977. With over a
               century of combined experience, our attorneys deliver focused, efficient defense representation for
               employers and insurance carriers across Michigan.
             </p>

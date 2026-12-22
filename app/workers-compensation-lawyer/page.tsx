@@ -19,7 +19,7 @@ const sections: ServiceSection[] = [
     lead: (
       <>
         <p>
-          When workplace injury claims arise, Charfoos Reiter Hébert PC provides experienced guidance through the
+          When workplace injury claims arise, Charfoos Reiter Hébert, PC provides experienced guidance through the
           complexities of workers&rsquo; compensation law. Serving clients throughout Michigan, our firm focuses on
           protecting the interests of employers and insurers in workers&rsquo; compensation matters.
         </p>
@@ -88,17 +88,17 @@ const sections: ServiceSection[] = [
     ],
     outro: (
       <p>
-        Effective defense helps control costs, manage risk, and achieve timely outcomes. Let Charfoos Reiter Hébert PC
+        Effective defense helps control costs, manage risk, and achieve timely outcomes. Let Charfoos Reiter Hébert, PC
         put our experience to work protecting your organization.
       </p>
     ),
   },
   {
     id: "why-crh",
-    title: "Why choose Charfoos Reiter Hébert PC",
+    title: "Why choose Charfoos Reiter Hébert, PC",
     lead: (
       <p>
-        Charfoos Reiter Hébert PC is a trusted choice for workers&rsquo; compensation defense in Michigan. Our commitment
+        Charfoos Reiter Hébert, PC is a trusted choice for workers&rsquo; compensation defense in Michigan. Our commitment
         to clients is reflected in every aspect of our practice:
       </p>
     ),
