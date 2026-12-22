@@ -16,7 +16,7 @@ const esc = (s: string) =>
  * Configure in Vercel → Project → Settings → Environment Variables:
  *   RESEND_API_KEY     – API key from resend.com
  *   CONTACT_TO_EMAIL   – where inquiries go (comma-separate multiple)
- *   CONTACT_FROM_EMAIL – a sender on a domain verified in Resend, e.g. "Website <web@crh-law.com>"
+ *   CONTACT_FROM_EMAIL – a sender on a domain verified in Resend, e.g. "Website <website@michigancompdefense.com>"
  */
 export async function sendContact(_prev: ContactState, form: FormData): Promise<ContactState> {
   // Honeypot: real visitors never fill this hidden field.

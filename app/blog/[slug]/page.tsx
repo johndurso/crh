@@ -39,7 +39,7 @@ export default async function PostPage({ params }: Props) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    image: post.image,
+    image: post.image ? new URL(post.image, site.url).href : undefined,
     author: { "@type": "Organization", name: site.name },
     publisher: { "@type": "Organization", name: site.name },
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,

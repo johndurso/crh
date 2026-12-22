@@ -25,7 +25,7 @@ The contact form sends email through [Resend](https://resend.com) using a plain 
 | --- | --- |
 | `RESEND_API_KEY` | `re_xxxxxxxx` |
 | `CONTACT_TO_EMAIL` | `intake@crh-law.com` (comma-separate for several) |
-| `CONTACT_FROM_EMAIL` | `Website <website@crh-law.com>` — must be on a domain verified in Resend |
+| `CONTACT_FROM_EMAIL` | `Website <website@michigancompdefense.com>` — must be on a domain verified in Resend |
 
 Without them, the form validates but tells visitors to call the office instead of silently dropping messages.
 
@@ -35,7 +35,6 @@ Without them, the form validates but tells visitors to call the office instead o
 | --- | --- |
 | Phone, address, nav, logo URL | `lib/site.ts` |
 | Attorney bios & CVs | `lib/team.ts` |
-| FAQs | `lib/faqs.ts` |
 | Blog posts | `content/posts/*.md` (frontmatter + paragraphs, `## ` for headings) |
 | Brand colors & type scale | `app/globals.css` (`@theme`) |
 | Fonts (self-hosted IBM Plex) | `app/fonts.ts` |
@@ -46,6 +45,6 @@ Without them, the form validates but tells visitors to call the office instead o
 ## Notes
 
 - **Fonts** are IBM Plex Serif and IBM Plex Sans Devanagari, self-hosted from `@fontsource` via `next/font/local` — no request to Google at runtime. Plex Sans Devanagari's tall Devanagari line metrics are overridden so Latin text centers properly.
-- **Images** (logo, attorney photos, blog images) currently load from the existing hibu CDN. Before cutting over DNS, download them into `/public` and update the URLs in `lib/site.ts`, `lib/team.ts` and the post frontmatter, since the hibu CDN may go away with that account. An SVG logo would be ideal.
+- **Images** are all local: logos in `/public`, attorney photos in `/public/images/team`, and blog images in `/public/images` (named after the post slug).
 - **Brand gray `#919191`** is used for rules and accents only. Body/secondary text uses `#1f1f1f` / `#555` to keep WCAG AA contrast.
-- **SEO:** per-page titles/descriptions/canonicals, `sitemap.xml`, `robots.txt`, JSON-LD (`LegalService`, `Person`, `BlogPosting`, `FAQPage`), and 308 redirects from the old hibu URLs (`/team`, `/national-workers-compensation-defense-network-nwcdn`, root-level blog slugs).
+- **SEO:** per-page titles/descriptions/canonicals, `sitemap.xml`, `robots.txt`, JSON-LD (`LegalService`, `Person`, `BlogPosting`), and 308 redirects from the old hibu URLs (`/team`, `/national-workers-compensation-defense-network-nwcdn`, root-level blog slugs).

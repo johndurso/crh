@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FaqList, PostCard, TeamCard } from "@/components/cards";
+import { PostCard, TeamCard } from "@/components/cards";
 import { ArrowRight, NetworkIcon, PhoneIcon, ScaleIcon, ShieldIcon } from "@/components/icons";
 import NetworkGraphic from "@/components/NetworkGraphic";
 import { CheckList, CtaBand, HeroTexture, SectionHeading, TextLink } from "@/components/ui";
-import { faqs } from "@/lib/faqs";
 import { getAllPosts } from "@/lib/posts";
 import { site } from "@/lib/site";
 import { team } from "@/lib/team";
@@ -219,7 +218,7 @@ export default function HomePage() {
             <SectionHeading eyebrow="Our team" title="Attorneys who know Michigan workers' comp." />
             <TextLink href="/about/our-team">Meet the full team</TextLink>
           </div>
-          <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {team.map((a) => (
               <TeamCard key={a.slug} a={a} />
             ))}
@@ -227,23 +226,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FAQ preview */}
-      <section className="py-20 md:py-28">
-        <div className="container-x grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <SectionHeading eyebrow="FAQs" title="Frequently asked questions." />
-            <div className="mt-8">
-              <TextLink href="/faqs">See all FAQs</TextLink>
-            </div>
-          </div>
-          <div className="lg:col-span-8">
-            <FaqList items={faqs.slice(0, 4)} />
-          </div>
-        </div>
-      </section>
-
       {/* Blog */}
-      <section className="border-t border-black/10 bg-light py-20 md:py-28">
+      <section className="py-20 md:py-28">
         <div className="container-x">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading eyebrow="Insights" title="Recent from the blog." />

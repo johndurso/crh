@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { logoUrl, nav, site } from "@/lib/site";
+import { legalNav, logoUrl, nav, site } from "@/lib/site";
 import { MapPin, PhoneIcon, ShieldIcon } from "./icons";
 
 export default function Footer() {
@@ -71,7 +71,16 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="container-x flex flex-col gap-3 py-6 text-[0.8rem] text-white/60 md:flex-row md:items-center md:justify-between">
+        <nav aria-label="Legal" className="container-x pt-6">
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-[0.85rem]">
+            {legalNav.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="underline underline-offset-4 hover:text-white">{l.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div className="container-x flex flex-col gap-3 pb-6 pt-4 text-[0.8rem] text-white/60 md:flex-row md:items-center md:justify-between">
           <p>&copy; {year} {site.name}. All rights reserved.</p>
           <p className="max-w-2xl md:text-right">
             Attorney advertising. The information on this website is for general information purposes only and does not

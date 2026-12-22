@@ -39,7 +39,7 @@ export default async function AttorneyPage({ params }: Props) {
     jobTitle: a.title,
     email: `mailto:${a.email}`,
     telephone: a.directDial,
-    image: a.photo,
+    image: new URL(a.photo, site.url).href,
     worksFor: { "@type": "LegalService", name: site.name, url: site.url },
     ...(a.linkedin ? { sameAs: [a.linkedin] } : {}),
   };
@@ -72,7 +72,7 @@ export default async function AttorneyPage({ params }: Props) {
               </a>
             </div>
           </div>
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-sm self-end bg-navy-700 md:col-span-5 md:max-w-none lg:col-span-4">
+          <div className="relative mx-auto aspect-square w-full max-w-sm self-end bg-navy-700 md:col-span-5 md:max-w-none lg:col-span-4">
             <Image
               src={a.photo}
               alt={`Portrait of ${a.name}`}

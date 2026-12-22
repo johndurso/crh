@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { CheckIcon } from "@/components/icons";
 import { sendContact, type ContactState } from "./actions";
@@ -111,6 +112,14 @@ export default function ContactForm() {
         </label>
         {e.ack && <p className="mt-1.5 text-sm text-red-700">{e.ack}</p>}
       </div>
+
+      <p className="text-sm text-muted">
+        See our{" "}
+        <Link href="/privacy-policy" className="font-medium text-navy underline underline-offset-4">
+          Privacy Policy
+        </Link>{" "}
+        for how we handle the information you submit.
+      </p>
 
       <button type="submit" disabled={pending} className="btn-primary w-full disabled:opacity-60 sm:w-auto">
         {pending ? "Sending…" : "Send message"}

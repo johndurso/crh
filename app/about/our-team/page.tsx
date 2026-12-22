@@ -20,8 +20,8 @@ export default function TeamPage() {
         title="Experienced defense attorneys."
         intro={
           <p>
-            Fellows of the College of Workers&rsquo; Compensation Lawyers, NWCDN founders, published authors, and
-            seasoned trial and appellate advocates.
+            A Fellow of the College of Workers&rsquo; Compensation Lawyers, an NWCDN founding member, published authors,
+            and seasoned trial and appellate advocates.
           </p>
         }
         crumbs={[{ label: "About CRH", href: "/about" }, { label: "Our Team" }]}
@@ -34,7 +34,7 @@ export default function TeamPage() {
               key={a.slug}
               className="group grid overflow-hidden border border-black/10 transition-colors hover:border-navy md:grid-cols-12"
             >
-              <div className="relative aspect-[4/5] bg-light md:col-span-4 md:aspect-auto md:min-h-[26rem] lg:col-span-3">
+              <div className="relative aspect-square self-start bg-light md:col-span-4 lg:col-span-3">
                 <Image
                   src={a.photo}
                   alt={`Portrait of ${a.name}`}

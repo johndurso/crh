@@ -34,8 +34,14 @@ export const nav: NavItem[] = [
     ],
   },
   { label: "Blog", href: "/blog" },
-  { label: "FAQs", href: "/faqs" },
   { label: "Contact", href: "/contact" },
+];
+
+export const legalNav: NavItem[] = [
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Cookie Policy", href: "/cookie-policy" },
+  { label: "Terms and Conditions", href: "/terms-and-conditions" },
+  { label: "Accessibility Statement", href: "/accessibility-statement" },
 ];
 
 export const logoUrl = "/crh-logo.webp"

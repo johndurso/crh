@@ -11,8 +11,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/about/our-team",
     "/blog",
-    "/faqs",
     "/contact",
+    "/privacy-policy",
+    "/cookie-policy",
+    "/terms-and-conditions",
+    "/accessibility-statement",
   ].map((p) => ({ url: `${site.url}${p}`, changeFrequency: "monthly" as const, priority: p === "" ? 1 : 0.8 }));
   const people = team.map((a) => ({ url: `${site.url}/about/our-team/${a.slug}`, priority: 0.6 }));
   const posts = getAllPosts().map((p) => ({ url: `${site.url}/blog/${p.slug}`, lastModified: p.date, priority: 0.6 }));

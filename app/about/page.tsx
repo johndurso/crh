@@ -36,11 +36,11 @@ const principles = [
 ];
 
 const leadership = [
-  "Founding Chair and founding members of the National Workers' Compensation Defense Network",
+  "Founding member of the National Workers' Compensation Defense Network",
   "Authors of the CRH Michigan Workers' Compensation Desk Reference for adjusters and self-insured employers",
   "Authors of the Michigan section of the LexisNexis Larson Series Emerging Issues Analysis",
   "Argued before the Michigan Supreme Court in Smitter v Thornapple Township (2013)",
-  "Fellows of the College of Workers' Compensation Lawyers",
+  "Fellow of the College of Workers' Compensation Lawyers",
   "Frequent lecturers for the ABA, NWCDN, and Michigan self-insurer and risk-management associations",
 ];
 
@@ -136,7 +136,7 @@ export default function AboutPage() {
             <SectionHeading eyebrow="Our team" title="Meet our attorneys." />
             <TextLink href="/about/our-team">View team profiles</TextLink>
           </div>
-          <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {team.map((a) => (
               <TeamCard key={a.slug} a={a} />
             ))}

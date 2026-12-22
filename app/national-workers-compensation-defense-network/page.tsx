@@ -163,13 +163,9 @@ export default function NwcdnPage() {
           <div className="md:col-span-7">
             <p className="eyebrow mb-4 text-navy">Founding leadership</p>
             <p className="font-serif text-2xl font-medium leading-snug text-black md:text-[1.9rem]">
-              James A. Reiter served as the NWCDN&rsquo;s Founding Chair, and Danial J. Hébert is a founding member and
-              former Chair of its Program Advisory Committee.
+              Danial J. Hébert is a founding member of the NWCDN and has chaired its Program Advisory Committee.
             </p>
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
-              <Link href="/about/our-team/james-a-reiter" className="inline-flex items-center gap-2 font-semibold text-navy hover:underline underline-offset-4">
-                James A. Reiter <ArrowRight width={16} height={16} />
-              </Link>
               <Link href="/about/our-team/danial-j-hebert" className="inline-flex items-center gap-2 font-semibold text-navy hover:underline underline-offset-4">
                 Danial J. Hébert <ArrowRight width={16} height={16} />
               </Link>
